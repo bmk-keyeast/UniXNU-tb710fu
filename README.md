@@ -1,5 +1,7 @@
 # UniXNU · TB710FU
 
+> **지금은 [bmk-keyeast/UniXNU-tb710fu-macos](https://github.com/bmk-keyeast/UniXNU-tb710fu-macos/tree/locked-bl)에서 작업합니다.** 그 저장소는 [**limingerf/UniXNU-tb710fu**](https://github.com/limingerf/UniXNU-tb710fu)(원본)의 포크이며, 이 태블릿에서 macOS 27.3이 로그인 화면과 바탕화면까지 부팅됩니다. 아래는 그 전에 따로 시도하던 이식 기록입니다.
+
 Lenovo Xiaoxin Pad Pro GT(TB710FU, SM8650)에 [UniXNU](https://github.com/UniXNU/UniXNU)로 XNU(iPadOS → macOS)를 베어메탈 포팅하는 저장소.
 
 - 하드웨어 값의 기준은 **메인라인 Linux** 트리([SpendyYT/tb710fu-linux](https://github.com/SpendyYT/tb710fu-linux), `sm8650.dtsi` + `sm8650-lenovo-tb710fu.dts`)
